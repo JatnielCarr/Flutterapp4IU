@@ -1,0 +1,74 @@
+# Flutter / Dart
+.dart_tool/
+.pub/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.flutter-credentials
+.metadata
+build/
+**/build/
+
+# Generated files
+generated_plugin_registrant.dart
+**/generated/
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Android
+android/.gradle/
+android/app/build/
+android/build/
+**/local.properties
+**/captures/
+**/outputs/
+android/key.properties
+*.keystore
+*.jks
+
+# iOS
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Flutter/ephemeral/
+ios/Pods/
+ios/.symlinks/
+Podfile.lock
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Logs
+*.log
+
+# Coverage
+/coverage/
+
+# Misc
+*.class
+*.jar
+*.war
+*.ear
+*.pyc
+*.pyo
+*.orig
+*.swp
+
+# Secrets and keys
+*.pem
+*.p12
+*.key
+*.crt
+
+# Flutter test
+/test_outputs/
